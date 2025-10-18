@@ -10,6 +10,7 @@ Published:  2025-10-18
 ## 🧠 Introduction
 
 OpenAI’s **Responses API** represents the next major evolution of ChatGPT — the foundation behind **GPT-5** and beyond.  
+
 It introduces deeper reasoning capabilities, structured outputs, and a simplified interface for multimodal and tool-driven workflows.
 
 In this post, we’ll explore:
