@@ -204,7 +204,3 @@ By adapting your code now, you ensure full compatibility with GPT-5 and all futu
 ---
 © 2025 **Brock Frary.** All rights reserved.
 
-**Author:** *Brock Frary*  
-**Category:** AI Engineering / LLM Integrations  
-**Tags:** GPT-5, OpenAI API, Responses API, Reasoning Models, Python
-
